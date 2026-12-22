@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:701a75,50:c026d3,100:fb7185&height=210&section=header&text=Blogzz&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Multi-User%20Flask%20Blogging%20Platform%20with%20Profiles%20%26%20Avatars&descAlignY=62&descSize=17&animation=fadeIn" width="100%" alt="Blogzz Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:701a75,50:c026d3,100:fb7185&height=210&section=header&text=Blogzz&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Multi-User%20Flask%20Blogging%20Platform%20with%20Profiles%20and%20Avatars&descAlignY=62&descSize=17&animation=fadeIn" width="100%" alt="Blogzz Banner" />
 
 <br />
 
