@@ -80,9 +80,9 @@ flowchart LR
     end
 
     subgraph Data["SQLAlchemy ORM + Pooling"]
-        UserTbl[("User Table (1:N)")]
+        UserTbl[("User Table - 1:N")]
         PostTbl[("Post Table")]
-        SQLite[("SQLite (instance/blog.db)")]
+        SQLite[("SQLite - instance/blog.db")]
     end
 
     App --> LoginMgr
