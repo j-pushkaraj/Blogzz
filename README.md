@@ -1,25 +1,29 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:090a0f,55:111827,100:1e293b&height=175&section=header&text=Blogzz&fontSize=38&fontColor=f8fafc&fontAlignY=42&desc=Multi-User%20Flask%20Blogging%20Platform%20with%20Profiles%20and%20Avatars&descColor=94a3b8&descAlignY=66&descSize=15&animation=fadeIn" width="100%" alt="Blogzz Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:701a75,50:c026d3,100:fb7185&height=210&section=header&text=Blogzz&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Multi-User%20Flask%20Blogging%20Platform%20with%20Profiles%20and%20Avatars&descAlignY=62&descSize=17&animation=fadeIn" width="100%" alt="Blogzz Banner" />
+  <p>
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=1000&color=F472B6&center=true&vCenter=true&width=760&height=34&lines=Multi-User+Publishing+with+Flask-Login+and+CSRF+Protection;Selectable+User+Avatars+and+Author-Guarded+CRUD+Posts;Paginated+Community+Feeds+and+Profile+Dashboards" alt="Animated Highlights" />
+  </p>
+
 
 <br />
 
 <!-- Tech Stack Badges -->
 <p>
-  <img src="https://img.shields.io/badge/Python-3.10+-1E293B?logo=python&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="Python" />
-  <img src="https://img.shields.io/badge/Flask-Web%20Framework-1E293B?logo=flask&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="Flask" />
-  <img src="https://img.shields.io/badge/Flask--Login-Auth-1E293B?logo=keycdn&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="Flask-Login" />
-  <img src="https://img.shields.io/badge/Flask--WTF-CSRF%20Forms-1E293B?logo=letsencrypt&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="Flask-WTF" />
-  <img src="https://img.shields.io/badge/SQLite-SQLAlchemy-1E293B?logo=sqlite&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="SQLite" />
-  <img src="https://img.shields.io/badge/Bootstrap-5.1-1E293B?logo=bootstrap&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="Bootstrap 5" />
+  <img src="https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Flask-Web%20Framework-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
+  <img src="https://img.shields.io/badge/Flask--Login-Auth-C026D3?style=for-the-badge&logo=keycdn&logoColor=white" alt="Flask-Login" />
+  <img src="https://img.shields.io/badge/Flask--WTF-CSRF%20Forms-9333EA?style=for-the-badge&logo=letsencrypt&logoColor=white" alt="Flask-WTF" />
+  <img src="https://img.shields.io/badge/SQLite-SQLAlchemy-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
+  <img src="https://img.shields.io/badge/Bootstrap-5.1-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap 5" />
 </p>
 
 <!-- GitHub Dynamic Badges -->
 <p>
-  <a href="https://github.com/j-pushkaraj/Blogzz/stargazers"><img src="https://img.shields.io/github/stars/j-pushkaraj/Blogzz?logo=github&style=flat-square&labelColor=090A0F&logoColor=E2E8F0&color=1E293B" alt="GitHub Stars" /></a>
-  <a href="https://github.com/j-pushkaraj/Blogzz/network/members"><img src="https://img.shields.io/github/forks/j-pushkaraj/Blogzz?logo=git&style=flat-square&labelColor=090A0F&logoColor=E2E8F0&color=1E293B" alt="GitHub Forks" /></a>
-  <img src="https://img.shields.io/github/repo-size/j-pushkaraj/Blogzz?logo=files&style=flat-square&labelColor=090A0F&logoColor=E2E8F0&color=1E293B" alt="Repo Size" />
-  <img src="https://img.shields.io/github/last-commit/j-pushkaraj/Blogzz?logo=clockify&style=flat-square&labelColor=090A0F&logoColor=E2E8F0&color=1E293B" alt="Last Commit" />
+  <a href="https://github.com/j-pushkaraj/Blogzz/stargazers"><img src="https://img.shields.io/github/stars/j-pushkaraj/Blogzz?style=for-the-badge&color=c026d3&logo=github" alt="GitHub Stars" /></a>
+  <a href="https://github.com/j-pushkaraj/Blogzz/network/members"><img src="https://img.shields.io/github/forks/j-pushkaraj/Blogzz?style=for-the-badge&color=db2777&logo=git" alt="GitHub Forks" /></a>
+  <img src="https://img.shields.io/github/repo-size/j-pushkaraj/Blogzz?style=for-the-badge&color=fb7185&logo=files&logoColor=white" alt="Repo Size" />
+  <img src="https://img.shields.io/github/last-commit/j-pushkaraj/Blogzz?style=for-the-badge&color=701a75&logo=clockify&logoColor=white" alt="Last Commit" />
 </p>
 
 <!-- Quick Navigation -->
@@ -36,20 +40,20 @@
 </div>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a id="overview"></a>
-## Executive Overview
+## ✍️ Executive Overview
 
 **Blogzz** is a full-stack multi-user social blogging application built with **Flask**, **Flask-SQLAlchemy**, **Flask-Login**, and **Flask-WTF**. Writers can register with custom selectable profile avatars, publish and manage articles with strict author ownership protection, browse paginated community and per-author feeds, and navigate a responsive **Bootstrap 5 + Font Awesome 6** interface backed by SQLite.
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a id="features"></a>
-## Key Features
+## ✨ Key Features
 
 | Module | Capability | Implementation Highlights |
 | :--- | :--- | :--- |
@@ -62,11 +66,11 @@
 | 🚦 **Error Handling & Logging** | Production-minded telemetry | Custom `403`, `404`, and `500` error handlers paired with error-level file logging (`app.log`). |
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a id="architecture"></a>
-## Application Architecture
+## 🏗️ Application Architecture
 
 ```mermaid
 flowchart LR
@@ -106,41 +110,41 @@ flowchart LR
     UserTbl --> SQLite
     PostTbl --> SQLite
 
-    style Browser fill:#0f172a,stroke:#64748b,stroke-width:1.5px,color:#f8fafc
-    style App fill:#111827,stroke:#818cf8,stroke-width:1.5px,color:#f8fafc
-    style LoginMgr fill:#1e293b,stroke:#94a3b8,stroke-width:1.5px,color:#f8fafc
-    style WTF fill:#0b1120,stroke:#38bdf8,stroke-width:1.5px,color:#f8fafc
-    style Hash fill:#171c2b,stroke:#a5b4fc,stroke-width:1.5px,color:#f8fafc
-    style Feed fill:#0f172a,stroke:#64748b,stroke-width:1.5px,color:#f8fafc
-    style Auth fill:#111827,stroke:#818cf8,stroke-width:1.5px,color:#f8fafc
-    style CRUD fill:#1e293b,stroke:#94a3b8,stroke-width:1.5px,color:#f8fafc
-    style Profile fill:#0b1120,stroke:#38bdf8,stroke-width:1.5px,color:#f8fafc
-    style UserTbl fill:#171c2b,stroke:#a5b4fc,stroke-width:1.5px,color:#f8fafc
-    style PostTbl fill:#0f172a,stroke:#64748b,stroke-width:1.5px,color:#f8fafc
-    style SQLite fill:#111827,stroke:#818cf8,stroke-width:1.5px,color:#f8fafc
+    style Browser fill:#701a75,stroke:#fb7185,stroke-width:2px,color:#ffffff
+    style App fill:#a21caf,stroke:#f5d0fe,stroke-width:2px,color:#ffffff
+    style LoginMgr fill:#86198f,stroke:#f0abfc,stroke-width:1.5px,color:#ffffff
+    style WTF fill:#86198f,stroke:#f0abfc,stroke-width:1.5px,color:#ffffff
+    style Hash fill:#86198f,stroke:#f0abfc,stroke-width:1.5px,color:#ffffff
+    style Feed fill:#be185d,stroke:#fda4af,stroke-width:1.5px,color:#ffffff
+    style Auth fill:#be185d,stroke:#fda4af,stroke-width:1.5px,color:#ffffff
+    style CRUD fill:#be185d,stroke:#fda4af,stroke-width:1.5px,color:#ffffff
+    style Profile fill:#be185d,stroke:#fda4af,stroke-width:1.5px,color:#ffffff
+    style UserTbl fill:#1e293b,stroke:#fb7185,stroke-width:2px,color:#f8fafc
+    style PostTbl fill:#1e293b,stroke:#fb7185,stroke-width:2px,color:#f8fafc
+    style SQLite fill:#0f172a,stroke:#c026d3,stroke-width:2px,color:#f8fafc
 ```
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a id="tech-stack"></a>
-## Tech Stack
+## 🛠️ Tech Stack
 
 | Layer | Technology | Purpose |
 | :--- | :--- | :--- |
-| **Backend Framework** | ![Flask](https://img.shields.io/badge/Flask-1E293B?logo=flask&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Core routing, Jinja2 template rendering, flash messaging, and error handlers |
-| **Authentication** | ![Flask-Login](https://img.shields.io/badge/Flask--Login_&_Werkzeug-1E293B?logo=python&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | User session lifecycle (`UserMixin`, `@login_required`) and salted password hashes |
-| **Forms & Validation** | ![WTForms](https://img.shields.io/badge/Flask--WTF_&_WTForms-1E293B?logo=python&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | CSRF protection and server-side validation (`RegistrationForm`, `LoginForm`, `PostForm`) |
-| **Database & ORM** | ![SQLite](https://img.shields.io/badge/SQLite_&_Flask--SQLAlchemy-1E293B?logo=sqlite&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Relational `User` / `Post` persistence with engine pool configuration (`pool_size=10`) |
-| **Frontend UI** | ![Bootstrap](https://img.shields.io/badge/Bootstrap_5.1_&_Font_Awesome_6-1E293B?logo=bootstrap&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Responsive card grid, dropdown navigation, pagination bar, and alert banners |
+| **Backend Framework** | ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) | Core routing, Jinja2 template rendering, flash messaging, and error handlers |
+| **Authentication** | ![Flask-Login](https://img.shields.io/badge/Flask--Login_&_Werkzeug-C026D3?style=flat-square&logo=python&logoColor=white) | User session lifecycle (`UserMixin`, `@login_required`) and salted password hashes |
+| **Forms & Validation** | ![WTForms](https://img.shields.io/badge/Flask--WTF_&_WTForms-9333EA?style=flat-square&logo=python&logoColor=white) | CSRF protection and server-side validation (`RegistrationForm`, `LoginForm`, `PostForm`) |
+| **Database & ORM** | ![SQLite](https://img.shields.io/badge/SQLite_&_Flask--SQLAlchemy-003B57?style=flat-square&logo=sqlite&logoColor=white) | Relational `User` / `Post` persistence with engine pool configuration (`pool_size=10`) |
+| **Frontend UI** | ![Bootstrap](https://img.shields.io/badge/Bootstrap_5.1_&_Font_Awesome_6-7952B3?style=flat-square&logo=bootstrap&logoColor=white) | Responsive card grid, dropdown navigation, pagination bar, and alert banners |
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a id="getting-started"></a>
-## Getting Started
+## 🚀 Getting Started
 
 ### 1. Clone the Repository
 ```bash
@@ -171,11 +175,11 @@ The app automatically initializes `instance/blog.db` via `db.create_all()` on st
 - **Login:** [`http://127.0.0.1:5000/login`](http://127.0.0.1:5000/login)
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a id="routes--models"></a>
-## Routes & Data Models
+## 📡 Routes & Data Models
 
 ### Application Endpoints
 
@@ -212,11 +216,11 @@ The app automatically initializes `instance/blog.db` via `db.create_all()` on st
 </details>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a id="project-structure"></a>
-## Project Structure
+## 📁 Project Structure
 
 ```text
 Blogzz/
@@ -246,15 +250,15 @@ Blogzz/
 ```
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <div align="center">
 
-### Author
+### 👨‍💻 Author
 
 Built with ❤️ by **[Pushkaraj Joshi](https://github.com/j-pushkaraj)**
 
-<img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/footer.svg" width="100%" alt="Blogzz Footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:701a75,50:c026d3,100:fb7185&height=110&section=footer" width="100%" alt="Blogzz Footer" />
 
 </div>
